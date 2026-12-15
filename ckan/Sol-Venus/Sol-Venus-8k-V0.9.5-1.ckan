@@ -1,0 +1,56 @@
+{
+  "spec_version": "v1.34",
+  "identifier": "Sol-Venus-8k",
+  "name": "Sol Venus Textures (8k)",
+  "abstract": "Sol Textures for Venus",
+  "author": [
+    "ballisticfox",
+    "Charon_S"
+  ],
+  "version": "V0.9.5-1",
+  "ksp_version": "1.12",
+  "license": "restricted",
+  "release_status": "stable",
+  "resources": {
+    "homepage": "https://github.com/RSS-Reborn/Sol-Configs/wiki",
+    "repository": "https://github.com/RSS-Reborn/Sol-Venus",
+    "bugtracker": "https://github.com/RSS-Reborn/Sol-Venus/issues",
+    "manual": "https://github.com/RSS-Reborn/Sol-Configs/wiki"
+  },
+  "tags": [
+    "config",
+    "planet-pack"
+  ],
+  "provides": [
+    "Sol-Venus"
+  ],
+  "depends": [
+    {
+      "name": "Sol-Core"
+    }
+  ],
+  "conflicts": [
+    {
+      "name": "Sol-Venus-4k"
+    },
+    {
+      "name": "Sol-Venus-16k"
+    }
+  ],
+  "install": [
+    {
+      "file": "GameData/Sol-Textures",
+      "install_to": "GameData"
+    }
+  ],
+  "download": "https://github.com/RSS-Reborn/Sol-Venus/releases/download/V0.9.5-1/Sol_Venus_8k.zip",
+  "download_size": 121399378,
+  "download_hash": {
+    "sha1": "BF6309CFC115B2B39F454CA314EC5A9D56B635BD",
+    "sha256": "7C29B28B07EEB05ADE3BFE73C79A6837F79B5337023ECC3B7A852FAAD92FAA3E"
+  },
+  "download_content_type": "application/zip",
+  "install_size": 158201946,
+  "release_date": "2026-12-15T04:23:15Z",
+  "x_generated_by": "rkan/0.3.7"
+}
